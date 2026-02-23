@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.938);
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 100px;
+    align-items: center;
+}
+
+/* Estilo título nav */
+nav h1 {
+    display: flex;
+    align-items: center;
+
+}
+
+/* Estilo links del nav */
+nav a {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    gap: 50px;
+}
+
+/* eliminar apariencia de link y puntitos*/
+a,
+ul {
+    text-decoration: none;
+    list-style-type: none;
+}
+
+/* ----estilo sección principal---- */
+header {
+    background-image: url(/assets/recursos/fondo\ granos\ café.jpg);
+    background-size: cover;
+    height: 350px;
+    /* alinear eje x */
+    text-align: center;
+    /* alinear eje y */
+    align-content: center;
+}
+
+/* ----estilo tarjetas productos---- */
+.cafeteras-card {
+    /* centrar contenido eje y */
+    background-color: #d9d9d94f;
+    border-radius: 11px;
+    padding: 20px;
+    /* margen abajo para separar tarjetas */
+    margin-bottom: 30px;
+    /* largo tarjeta para que no se alargue */
+    max-width: 300px;
+    text-align: center;
+}
+
+/* estilo caja contenedora tarjetas */
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 70px 0 70px 0;
+}
+
+/* tamaño imagenes */
+img {
+    width: 200px;
+    height: 200px;
+}
+
+/* ---estilo footer----- */
+footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.938);
+    padding: 80px 100px;
+    color: white;
+}
+
+footer a {
+    color: white;
+}
+.links-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+form button {
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    padding: 2px 10px;
+    cursor: pointer;
+}
